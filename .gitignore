@@ -31,20 +31,12 @@ fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
 
-.claude-flow/
-CLAUDE.md
 pending-insights.jsonl
 *.xcuserstate
 xcuserdata/
 xcshareddata/
 
-# Local working files (not part of the project)
-CLAUDE.md
-AGENTS.md
-WARP.md
+# Local working notes (not part of the project)
 REVIEW_FINDINGS.md
 landing-plan.md
-.claude/
-.claude-flow/
-.codegraph/
 .audit/
